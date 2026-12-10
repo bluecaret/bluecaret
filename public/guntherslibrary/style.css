@@ -326,3 +326,18 @@ dialog.iconPopover {
     font-size: 1.6rem;
   }
 }
+
+.box.twigs.statement {
+  padding: 2.4rem 2.4rem;
+  line-height: 1.6;
+  & p,
+  & h2,
+  & h3,
+  & ul,
+  & ol {
+    margin-block-end: 1.6rem;
+  }
+  & li {
+    margin-block-end: .4rem;
+  }
+}
