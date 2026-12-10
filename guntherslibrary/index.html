@@ -15,6 +15,7 @@
     />
     <meta name="apple-mobile-web-app-title" content="Gunther's Library | A Stardew Valley Companion App" />
     <meta name="application-name" content="Gunther's Library | A Stardew Valley Companion App" />
+    <link rel="icon" href="/guntherslibrary/favicon.png" type="image/png" sizes="32x32" />
     <meta property="og:image" content="/assets/guntherslibrary-logo-full.png" />
     <meta property="og:url" content="https://www.carettab.com" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -26,7 +27,7 @@
     <main>
       <h1 class="logo mainWidth">
         <a href="/guntherslibrary/">
-          <img src="img/guntherslibrary-logo-full.png" alt="Gunther's Library logo" />
+          <img src="/guntherslibrary/img/guntherslibrary-logo-full.png" alt="Gunther's Library logo" />
         </a>
       </h1>
       <div class="slogan mainWidth">An Unofficial Stardew Valley Guide App</div>
@@ -237,7 +238,7 @@
           <div class="featureIcon">
             <div class="appIcon" aria-hidden="true" style="--x: 3; --y: 57; --size: 3.8rem; --adjust: 1"></div>
           </div>
-          <p>Fully Offline! Nothing is tracked, full privacy!</p>
+          <p>Fully Offline! Track your game while off-grid!</p>
         </div>
         <div class="box sticks">
           <div class="featureIcon">
@@ -382,7 +383,10 @@
       <div class="helpBox mainWidth">
         <a href="/contact" class="btn"> Contact the Developer </a>
         <a href="https://www.reddit.com/r/GunthersLibrary/" target="_blank" rel="noopener noreferrer" class="btn">
-          Discuss on Reddit at r/GunthersLibrary
+          Discuss on Reddit
+        </a>
+        <a href="https://discord.gg/Z8hYEc6A4Q" target="_blank" rel="noopener noreferrer" class="btn">
+          Discuss on Discord
         </a>
       </div>
       <footer class="mainWidth">
@@ -390,7 +394,9 @@
           <div class="footerContentBox note">
             <div class="designedBy">
               Designed &amp; Developed by
-              <a href="/" class="a"><img class="bluecaretLogo" src="img/ui/bluecaret.svg" alt="BlueCaret logo" /></a>
+              <a href="/" class="a"
+                ><img class="bluecaretLogo" src="/guntherslibrary/img/ui/bluecaret.svg" alt="BlueCaret logo"
+              /></a>
             </div>
             <div>
               <a href="https://www.buymeacoffee.com/bluecaret" class="bmc"
@@ -400,6 +406,7 @@
             <div class="copyright">
               &copy; <span id="currentYear"></span> BlueCaret.
               <a href="/guntherslibrary/privacy/" class="a">Privacy Policy</a>.
+              <a href="/guntherslibrary/ai/" class="a">AI Disclosure</a>.
             </div>
             <div class="concernedape">
               Stardew Valley assets are property of
@@ -474,30 +481,7 @@
         }
       }
       updateCurrentYear()
-
-      // Image dialog functionality
-      // const dialog = document.getElementById('imageDialog')
-      // const dialogImage = document.getElementById('dialogImage')
-
-      // document.querySelectorAll('.gallery img').forEach((img) => {
-      //   img.addEventListener('click', () => {
-      //     dialogImage.src = img.dataset.full
-      //     dialogImage.alt = img.alt
-      //     dialog.showModal()
-      //   })
-      // })
-
-      // dialog.addEventListener('click', (e) => {
-      //   if (e.target === dialog) dialog.close()
-      // })
-
-      // dialog.querySelector('.close').addEventListener('click', () => {
-      //   dialog.close()
-      // })
     </script>
-    <script type="module" src="/js/header.js"></script>
-    <script type="module" src="/js/footer.js"></script>
-    <!-- <script type="module" src="/js/gallery.js"></script> -->
     <script data-goatcounter="https://bluecaret.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   </body>
 </html>
